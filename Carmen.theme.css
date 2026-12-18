@@ -1,9 +1,9 @@
 /**
- * @name Dark Matter
+ * @name Dark Matter Carmen
  * @author Tropical#8908, Hammock#3110
  * @version 3.0.0
  * @description A cold, dark & frosty theme.
- * @source https://github.com/DiscordStyles/DarkMatter/
+ * @source https://github.com/Raimahun87/XCarmen/
 */
 
 @import url('https://DiscordStyles.github.io/DarkMatter/src/base.css');
@@ -11,11 +11,11 @@
 /* Variables */
 :root {
     --avatar-size: 32px;
-    --background-image: url('https://i.imgur.com/7SbtKvw.png');
+    --background-image: url('https://raw.githubusercontent.com/Raimahun87/XCarmen/main/carmen.jpg');
     --home-image: url('https://i.imgur.com/233d55Y.gif');
-    --background-solid: #161921;
-    --background-solid-dark: #101218;
-    --background-solid-darker: #0c0e12;
+    --background-solid: rgba(22, 25, 33, 0.65);
+    --background-solid-dark: rgba(16, 18, 24, 0.75);
+    --background-solid-darker: rgba(12, 14, 18, 0.82);
     --accent: 37, 172, 232;
     --accent-alt: 29, 101, 134;
 }
